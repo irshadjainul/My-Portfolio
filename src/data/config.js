@@ -11,7 +11,7 @@ export const config = {
     github: "https://github.com/irshadjainul",
     linkedin: "https://linkedin.com/in/irshadjainul",
     twitter: "https://twitter.com/theirshadjainul",
-    whatsapp: "https://wa.me/6202394002",
+    whatsapp: "https://wa.me/irshadjainul",
   },
 
   resumeUrl: "/resume.pdf",
